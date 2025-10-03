@@ -1,0 +1,9 @@
+name: lab1
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - nbconvert
+  - ipykernel
+  - seaborn
+  - jupyter
